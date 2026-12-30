@@ -21,7 +21,7 @@ A driver knows one device or one machine: its ports, commands and errors. What i
 | Tag | Device | Source | Bytes |
 |---|---|---|---|
 | `ZC` | the SD card in a Z-Controller's slot: SDSC, SDHC, SDXC and MMC | `zc/zc.asm` | 410 |
-| `GTK` | the USB stick of a Gotek with FlashFloppy, by its Direct Access | `gtk/gtk.asm` | 669 |
+| `GTK` | the USB stick of a Gotek with FlashFloppy, by its Direct Access | `gtk/gtk.asm` | 668 |
 | `HDD` / `HD2` | an ATA disk on NemoIDE: Pentagon, ZX Evolution, TS-Conf, ZX | `nemo/nemo.asm` | 335 |
 | `HDD` / `HD2` | an ATA disk on SMUC: Scorpion and GMX | `smuc/smuc.asm` | 359 |
 
@@ -134,7 +134,7 @@ the resident to HL and returns success. `sco/sco.asm` uses both, `hellom/hellom.
 The entry may spoil AF, BC and HL and returns nothing. The other registers, the memory page and the interrupt state
 must stay as they were.
 
-QC detects the machine, and a driver can't add a tag of its own. A KAY 1024 comes as `SCO`, a machine QC knows nothing
+QC detects the machine, and a driver can't add a new machine tag. A KAY 1024 comes as `SCO`, a machine QC knows nothing
 about as `ZX`. A driver written for such a machine checks for itself that the machine is the right one.
 
 ## Building
